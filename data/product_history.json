@@ -7607,5 +7607,32 @@
     ],
     "target_audience": "Busy professionals and creators",
     "use_case": "Planning, execution, and weekly review"
+  },
+  {
+    "created_at": "2026-12-18T13:39:52.641333",
+    "title": "Empower Your Teaching: Terracotta Study Planner Bundle",
+    "niche": "teacher",
+    "product_family": "printable_bundle",
+    "product_subtype": "study planner bundle",
+    "product_type": "study planner bundle",
+    "fingerprint": "f6028ab46c0ab81d",
+    "novelty_score": 96,
+    "quality_score": 100,
+    "quality_notes": [],
+    "section_headings": [
+      "Lesson Planning Overview",
+      "Student Progress Tracker",
+      "Monthly Curriculum Map",
+      "Parent Communication Log",
+      "Professional Development Goals",
+      "Classroom Activity Planner",
+      "Weekly Overview",
+      "Assessment Tracker",
+      "Resource Catalog",
+      "Event Planning Calendar"
+    ],
+    "chapter_headings": [],
+    "target_audience": "Teachers and educators looking to enhance their planning and organization.",
+    "use_case": "Use this planner bundle at the beginning of the school year or each term to structure your teaching materials, lesson plans, and student assessments effectively."
   }
 ]
